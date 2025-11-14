@@ -1,0 +1,25 @@
+# macOS
+.DS_Store
+
+# Xcode
+DerivedData/
+build/
+*.xcworkspace/
+*.xcuserstate
+**/xcuserdata/
+**/xcshareddata/WorkspaceSettings.xcsettings
+
+# SwiftPM
+.build/
+Package.resolved
+
+# Logs
+*.log
+
+# App caches
+**/Library/Caches/
+
+# OneClickNamer specific
+OneClickNamer/.build/
+OneClickNamer/build_log.txt
+OneClickNamer/.trae/

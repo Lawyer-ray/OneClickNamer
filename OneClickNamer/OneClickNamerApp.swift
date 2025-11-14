@@ -11,7 +11,8 @@ import SwiftUI
 struct OneClickNamerApp: App {
     var body: some Scene {
         WindowGroup {
-            ContentView()
+            ModernContentView()
+                .frame(minWidth: 800, minHeight: 600)
         }
     }
 }
